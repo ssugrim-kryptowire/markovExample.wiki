@@ -61,4 +61,4 @@ number of times for each of the 3 contingencies
 After the code is run, the user can visually observe a shift in the mass for the cases that have a recovery path (ie. 121 and 123). An example run looks like:
 | ![Figure_1](https://github.com/ssugrim-kryptowire/markovExample/assets/134432720/d1e21b69-5fae-4357-af82-c8ed174d3077) |
 | :--: |
-| Distribution of observation probability mass over 10,000 runs for each case |
+| Distribution of observation probability mass over 10,000 runs for each case. Note how in the 123 vs 111 case, the 123 distribution has slightly more mass to the left (the blue that peeks out above the brown). The same is true for the 121 vs 111 case, but slightly less so because 121 has fewer recovery transitions. This can also be seen in the bar charts where the 121 and 123 medians are slightly lower.| 
