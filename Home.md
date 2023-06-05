@@ -52,8 +52,13 @@ When drawing digits sequentially, 123 has a slight advantage over 111 because of
 
 Since no one trusts the math, the code in this repo is written to simulate the problem. The conops is as follows:
 1. one_run_seq will draw integers until the target sequence is observed. It tracks how many times it had to sample to get the target
-1. get_data will do one_run_seq RUNS number of times for each of the 3 contingencies
+1. get_data will do one_run_seq RUNS 
+
+number of times for each of the 3 contingencies
 1. qunatile stats will be logged using numpy to compute the quantiles
 1. histograms for the 3 cases will be drawn using matplotlib
 
-After the code is run, the user can visually observe a shift in the mass for the cases that have a recovery path (ie. 121 and 123). 
+After the code is run, the user can visually observe a shift in the mass for the cases that have a recovery path (ie. 121 and 123). An example run looks like:
+| ![Figure_1](https://github.com/ssugrim-kryptowire/markovExample/assets/134432720/d1e21b69-5fae-4357-af82-c8ed174d3077) |
+| :--: |
+| Distribution of observation probability mass over 10,000 runs for each case |
