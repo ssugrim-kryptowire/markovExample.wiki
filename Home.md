@@ -1,6 +1,6 @@
 # Problem statement
 
-Consider a stream of integers drawn one at a time. Within a 3 integer window, which sequence is more likely to occur first, 111 or 123? Follow on question are:
+Consider a stream of digits drawn one at a time. Within a 3 integer window, which sequence is more likely to occur first, 111 or 123? Follow on question are:
 * What about 121?
 * Other considerations?
 
